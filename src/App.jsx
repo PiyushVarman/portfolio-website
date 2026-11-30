@@ -84,7 +84,7 @@ function App() {
       <main className='pt-0'>
         <div className="flex flex-col-reverse xl:flex-row items-center letter-spacing justify-center xl:left-0 xl:bg-right xl:min-h-screen">
           <div className="w-full flex flex-col items-center gap-4">
-            <TypingAnimation words={['Piyush','Varman','Piyush Varman']} cursorStyle="underscore" blinkCursor={true} className="z-1 overflow-hidden text-center backdrop-blur outline xl:px-10 text-5xl xl:text-8xl tracking-tighter hover:scale-110 hover:text-amber-200 hover:px-1 hover:rounded-xs transition-all duration-500">Piyush Varman</TypingAnimation>
+            <TypingAnimation typeSpeed={100} words={['Piyush Varman']} cursorStyle="underscore" blinkCursor={true} className="z-1 overflow-hidden text-center backdrop-blur outline xl:px-10 text-5xl xl:text-8xl tracking-tighter hover:scale-110 hover:text-amber-200 hover:px-1 hover:rounded-xs transition-all duration-500">Piyush Varman</TypingAnimation>
             <p className="gap-4 italic xl:text-2xl">Junior at VIT Chennai</p>
           </div>
           <div className='w-screen flex flex-col items-center xl:w-1/2'>
@@ -99,7 +99,7 @@ function App() {
         <section className="relative bg-black/80 h-[70vh] mt-20! flex flex-col items-center overflow-hidden">
           <h1 className="p-5 text-5xl font-bold text-center  text-transparent bg-linear-to-b from-white to-black bg-clip-text mt-[10vh] rounded-full hover:text-shadow-sm hover:text-shadow-white/10 duration-450 hover:scale-101 mb-10!">About Me</h1>
           <div className="relative flex flex-col items-center justify-center w-[80vw] h-[30vh]  text-center xl:mt-10! mt-20!">
-            <AnimatedList className="text-sm xl:text-xl">
+            <AnimatedList className="text-sm *:w-screen *:xl:w-[65vw]! xl:text-xl">
             <p className={'leading-6'}>Hi!👋</p>
             <p className='leading-6'>I'm Piyush Varman, a junior at VIT Chennai, India.</p>
             <p className='leading-6'>I'm an asipiring AI Engineer with experience in AI Technologies<br/> such as LangChain and related disciplines including ML, RAG and NLP.</p>
