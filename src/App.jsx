@@ -99,7 +99,7 @@ function App() {
         <section className="relative bg-black/80 h-[70vh] mt-20! flex flex-col items-center overflow-hidden">
           <h1 className="p-5 text-5xl font-bold text-center  text-transparent bg-linear-to-b from-white to-black bg-clip-text mt-[10vh] rounded-full hover:text-shadow-sm hover:text-shadow-white/10 duration-450 hover:scale-101 mb-10!">About Me</h1>
           <div className="relative flex flex-col items-center justify-center w-[80vw] h-[30vh]  text-center xl:mt-10! mt-20!">
-            <AnimatedList className="text-sm *:w-screen *:xl:w-[65vw]! xl:text-xl">
+            <AnimatedList className="text-sm *:w-[90]! *:xl:w-[65vw]! xl:text-xl">
             <p className={'leading-6'}>Hi!👋</p>
             <p className='leading-6'>I'm Piyush Varman, a junior at VIT Chennai, India.</p>
             <p className='leading-6'>I'm an asipiring AI Engineer with experience in AI Technologies<br/> such as LangChain and related disciplines including ML, RAG and NLP.</p>
